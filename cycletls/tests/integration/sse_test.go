@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Danny-Dasilva/CycleTLS/cycletls"
 	fhttp "github.com/Danny-Dasilva/fhttp"
+	"github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 // Simple SSE server for testing

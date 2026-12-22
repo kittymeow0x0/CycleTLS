@@ -9,7 +9,7 @@ import (
 	"sync"
 	"testing"
 
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 // TestPanicRegression tests the specific scenario that caused the panic:

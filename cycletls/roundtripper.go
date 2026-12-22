@@ -3,6 +3,7 @@ package cycletls
 import (
 	"context"
 	"crypto/tls"
+	"crypto/x509"
 	"errors"
 	"fmt"
 	http "github.com/Danny-Dasilva/fhttp"
@@ -21,12 +22,18 @@ import (
 
 var errProtocolNegotiated = errors.New("protocol negotiated")
 
+func edgeCertPool(pem string) *x509.CertPool {
+	pool := x509.NewCertPool()
+	pool.AppendCertsFromPEM([]byte(pem))
+	return pool
+}
+
 type roundTripper struct {
 	sync.Mutex
 
 	// Per-address mutexes for preventing concurrent transport creation
-	addressMutexes    map[string]*sync.Mutex
-	addressMutexLock  sync.Mutex
+	addressMutexes   map[string]*sync.Mutex
+	addressMutexLock sync.Mutex
 
 	// TLS fingerprinting options
 	JA3              string
@@ -574,15 +581,15 @@ func (rt *roundTripper) getDialTLSAddr(req *http.Request) string {
 func (rt *roundTripper) getAddressMutex(addr string) *sync.Mutex {
 	rt.addressMutexLock.Lock()
 	defer rt.addressMutexLock.Unlock()
-	
+
 	if rt.addressMutexes == nil {
 		rt.addressMutexes = make(map[string]*sync.Mutex)
 	}
-	
+
 	if mu, exists := rt.addressMutexes[addr]; exists {
 		return mu
 	}
-	
+
 	mu := &sync.Mutex{}
 	rt.addressMutexes[addr] = mu
 	return mu

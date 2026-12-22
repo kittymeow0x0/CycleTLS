@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 func TestDelayResponseOrder(t *testing.T) {

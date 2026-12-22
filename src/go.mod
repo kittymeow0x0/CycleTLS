@@ -1,12 +1,12 @@
-module github.com/Danny-Dasilva/CycleTLS/src
+module github.com/kittymeow0x0/CycleTLS/src
 
 go 1.24
 
 toolchain go1.24.4
 
-replace github.com/Danny-Dasilva/CycleTLS/cycletls => ../cycletls
+replace github.com/kittymeow0x0/CycleTLS/cycletls => ../cycletls
 
-require github.com/Danny-Dasilva/CycleTLS/cycletls v1.0.29
+require github.com/kittymeow0x0/CycleTLS/cycletls v1.0.29
 
 require (
 	github.com/Danny-Dasilva/fhttp v0.0.0-20260106165651-41258808b131 // indirect

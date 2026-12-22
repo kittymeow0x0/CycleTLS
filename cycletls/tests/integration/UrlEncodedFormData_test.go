@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"testing"
 
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 type FormResponse struct {

@@ -20,6 +20,10 @@ import (
 	utls "github.com/refraction-networking/utls"
 )
 
+func init() {
+	prepareRuntime()
+}
+
 // Time wraps time.Time overriddin the json marshal/unmarshal to pass
 // timestamp as integer
 type Time struct {

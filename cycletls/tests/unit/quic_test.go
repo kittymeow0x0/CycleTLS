@@ -3,7 +3,7 @@ package unit
 import (
 	"testing"
 
-	"github.com/Danny-Dasilva/CycleTLS/cycletls"
+	"github.com/kittymeow0x0/CycleTLS/cycletls"
 	utls "github.com/refraction-networking/utls"
 )
 

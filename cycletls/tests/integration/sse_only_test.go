@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Danny-Dasilva/CycleTLS/cycletls"
+	"github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 func TestSSEOnly(t *testing.T) {

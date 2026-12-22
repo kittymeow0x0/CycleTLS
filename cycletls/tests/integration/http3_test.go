@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/Danny-Dasilva/CycleTLS/cycletls"
 	http "github.com/Danny-Dasilva/fhttp"
+	"github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 func TestHTTP3Request(t *testing.T) {

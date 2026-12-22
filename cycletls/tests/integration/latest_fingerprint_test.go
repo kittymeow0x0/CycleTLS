@@ -8,7 +8,7 @@ import (
 	"testing"
 
 	// cycletls "../../../cycletls"
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 type AkamaiOptions struct {

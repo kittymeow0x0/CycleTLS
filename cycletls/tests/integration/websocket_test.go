@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Danny-Dasilva/CycleTLS/cycletls"
 	"github.com/gorilla/websocket"
+	"github.com/kittymeow0x0/CycleTLS/cycletls"
 	utls "github.com/refraction-networking/utls"
 )
 

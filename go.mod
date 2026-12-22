@@ -1,19 +1,26 @@
-module github.com/Danny-Dasilva/CycleTLS
+module github.com/kittymeow0x0/CycleTLS
 
 go 1.24
 
+toolchain go1.24.4
+
+require github.com/kittymeow0x0/CycleTLS/cycletls v1.0.26
+
 require (
-	github.com/Danny-Dasilva/CycleTLS/cycletls v1.0.26 // indirect
 	github.com/Danny-Dasilva/fhttp v0.0.0-20260106165651-41258808b131 // indirect
 	github.com/andybalholm/brotli v1.2.7 // indirect
-	github.com/cloudflare/circl v1.3.7 // indirect
+	github.com/cloudflare/circl v1.3.8 // indirect
+	github.com/gaukas/clienthellod v0.4.2 // indirect
+	github.com/gaukas/godicttls v0.0.4 // indirect
 	github.com/go-task/slim-sprig v0.0.0-20230315185526-52ccab3ef572 // indirect
+	github.com/google/gopacket v1.1.19 // indirect
 	github.com/google/pprof v0.0.0-20250630185457-6e76a2b096b5 // indirect
 	github.com/gorilla/websocket v1.5.1 // indirect
 	github.com/klauspost/compress v1.18.0 // indirect
 	github.com/onsi/ginkgo/v2 v2.23.4 // indirect
 	github.com/quic-go/qpack v0.5.1 // indirect
 	github.com/quic-go/quic-go v0.53.0 // indirect
+	github.com/refraction-networking/uquic v0.0.6 // indirect
 	github.com/refraction-networking/utls v1.8.0 // indirect
 	go.uber.org/mock v0.5.2 // indirect
 	golang.org/x/crypto v0.40.0 // indirect
@@ -26,4 +33,4 @@ require (
 	h12.io/socks v1.0.3 // indirect
 )
 
-replace github.com/Danny-Dasilva/CycleTLS/cycletls => ./cycletls
+replace github.com/kittymeow0x0/CycleTLS/cycletls => ./cycletls

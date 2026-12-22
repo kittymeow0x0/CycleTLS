@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"testing"
 
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 func SimpleFileWriteTest(t *testing.T) {

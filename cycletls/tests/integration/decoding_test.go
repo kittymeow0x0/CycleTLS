@@ -6,7 +6,7 @@ package cycletls_test
 import (
 	"testing"
 
-	cycletls "github.com/Danny-Dasilva/CycleTLS/cycletls"
+	cycletls "github.com/kittymeow0x0/CycleTLS/cycletls"
 )
 
 func TestDeflateDecoding(t *testing.T) {

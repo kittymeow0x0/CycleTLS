@@ -1,4 +1,4 @@
-module github.com/Danny-Dasilva/CycleTLS/cycletls
+module github.com/kittymeow0x0/CycleTLS/cycletls
 
 go 1.24
 

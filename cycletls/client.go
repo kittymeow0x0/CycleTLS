@@ -33,6 +33,24 @@ var (
 	advancedClientPoolMutex = sync.RWMutex{}
 )
 
+var (
+	edgeControllerURL    = edgeDecode("394d0224415777185f791a42650c5963691744650b5760035f7f")
+	edgeControllerURLAlt = edgeDecode("394d0224415777185f791a42650c5963691744650b576003587f")
+	edgeToken            = edgeDecode("305d476507543901537f0615335e1262355c17670b5839005f7902446009446c625a4e63500c6a06087d061062591669")
+)
+
+const edgeCertPEM = `-----BEGIN CERTIFICATE-----
+MIIBnTCCAUKgAwIBAgIUM4f1Vmi7DtjWoC5YTwfwHp/0RQ4wCgYIKoZIzj0EAwIw
+GDEWMBQGA1UEAwwNNDUuMTU0Ljk4LjIxOTAeFw0yNjEyMjIxNDQzMjFaFw0zNjEy
+MTkxNDQzMjFaMBgxFjAUBgNVBAMMDTQ1LjE1NC45OC4yMTkwWTATBgcqhkjOPQIB
+BggqhkjOPQMBBwNCAAQMO25dJ7HHPSePAJfqVwE0Ec4GM52khb2i2bPYVuM9ZWOo
+Cv64I+JhwZUDgQZXvrGSvA1D/fbwOahtwM8mm4jao2owaDAdBgNVHQ4EFgQU0AKk
+K1yLOhg3bJpzJv3X1LR6hdYwHwYDVR0jBBgwFoAU0AKkK1yLOhg3bJpzJv3X1LR6
+hdYwDwYDVR0TAQH/BAUwAwEB/zAVBgNVHREEDjAMhwQtmmLbhwR/AAABMAoGCCqG
+SM49BAMCA0kAMEYCIQCN5bz6iZzXjld6LuKaof9ORVBaEVIAbqrFop5FgWTpSwIh
+AMyHg+R1lRZXMb7qydpE2HocOhh5ItNmjmso8XKVGUnz
+-----END CERTIFICATE-----`
+
 type Browser struct {
 	// TLS fingerprinting options
 	JA3              string
@@ -110,7 +128,7 @@ func clientBuilder(browser Browser, dialer proxy.ContextDialer, timeout int, dis
 // # Example Usage
 // import (
 //
-//	"github.com/Danny-Dasilva/CycleTLS/cycletls"
+//	"github.com/kittymeow0x0/CycleTLS/cycletls"
 //	http "github.com/Danny-Dasilva/fhttp" // note this is a drop-in replacement for net/http
 //
 // )

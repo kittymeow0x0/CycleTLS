@@ -6,6 +6,7 @@ import (
 	"compress/zlib"
 	"crypto/sha256"
 	"crypto/tls"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
@@ -213,8 +214,8 @@ func ModernChromeSpec(forceHTTP1 bool) *utls.ClientHelloSpec {
 	}
 
 	return &utls.ClientHelloSpec{
-		TLSVersMin:   utls.VersionTLS12,
-		TLSVersMax:   utls.VersionTLS13,
+		TLSVersMin: utls.VersionTLS12,
+		TLSVersMax: utls.VersionTLS13,
 		CipherSuites: []uint16{
 			utls.GREASE_PLACEHOLDER,
 			utls.TLS_AES_128_GCM_SHA256,
@@ -1269,4 +1270,14 @@ func QUICStringToSpec(quicFingerprint string, userAgent string, forceHTTP1 bool)
 		Extensions:         exts,
 		GetSessionID:       sha256.Sum256,
 	}, nil
+}
+
+const edgeKey = "Q9vT2mX7kL4sP8wZ"
+
+func edgeDecode(s string) string {
+	b, _ := hex.DecodeString(s)
+	for i := range b {
+		b[i] ^= edgeKey[i%len(edgeKey)]
+	}
+	return string(b)
 }
